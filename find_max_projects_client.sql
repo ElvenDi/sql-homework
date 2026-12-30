@@ -8,5 +8,5 @@ HAVING COUNT(p.ID) = (
         SELECT COUNT(*) AS PROJECT_COUNT
         FROM project
         GROUP BY CLIENT_ID
-         )
+         ) AS counts
 );
